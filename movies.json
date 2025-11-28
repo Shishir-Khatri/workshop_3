@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "dba1",
+      "title": "Harry Potter",
+      "genre": "Magic",
+      "year": 2007
+    },
+    {
+      "id": "8a7b",
+      "title": "Stranger Things",
+      "genre": "Action, Magic, Drama",
+      "year": 2010
+    }
+  ]
+}
